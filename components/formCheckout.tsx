@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Dialog, Transition } from "@headlessui/react";
+import { Dialog, DialogBackdrop, Transition } from "@headlessui/react";
 import { Fragment } from "react";
 import { X } from "lucide-react";
 import IconButton from "@/components/ui/icon-button";
@@ -11,15 +11,20 @@ import { toast } from "react-hot-toast";
 interface ModalProps {
   open: boolean;
   onClose: () => void;
-  onCheckout: (formData: any) => void;
-  children?: React.ReactNode;
+  onCheckout: (formData: CheckoutFormData) => void;
+}
+
+export interface CheckoutFormData {
+  name: string;
+  email: string;
+  phone: string;
+  alamat: string;
 }
 
 const FormCheckout: React.FC<ModalProps> = ({
   open,
   onClose,
   onCheckout,
-  children,
 }) => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -61,7 +66,7 @@ const FormCheckout: React.FC<ModalProps> = ({
             leaveFrom="opacity-100 scale-100"
             leaveTo="opacity-0 scale-95"
           >
-            <Dialog.Overlay className="fixed inset-0 bg-black opacity-50" />
+            <DialogBackdrop className="fixed inset-0 bg-black opacity-50" />
           </Transition.Child>
 
           <span

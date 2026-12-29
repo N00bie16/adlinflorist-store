@@ -33,7 +33,7 @@ Key Features:
 
 ### Prerequisites
 
-**Node version 14.x**
+**Node.js version 20.9 or later**
 
 ### Cloning the repository
 

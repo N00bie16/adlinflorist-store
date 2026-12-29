@@ -1,12 +1,11 @@
 // Summary.tsx
 import { useState, useEffect } from "react";
-import axios from "axios";
 import { useSearchParams } from "next/navigation";
 import { toast } from "react-hot-toast";
 import Button from "@/components/ui/button";
 import Currency from "@/components/ui/currency";
 import useCart from "@/hooks/use-cart";
-import FormCheckout from "@/components/formCheckout";
+import FormCheckout, { type CheckoutFormData } from "@/components/formCheckout";
 
 const Summary = () => {
   const searchParams = useSearchParams();
@@ -38,7 +37,7 @@ const Summary = () => {
     return total + Number(item.price);
   }, 0);
 
-  const onCheckout = async (formData: any) => {
+  const onCheckout = async (formData: CheckoutFormData) => {
     // Perform any necessary processing with formData
 
     // Send a request to the server to initiate the checkout process
