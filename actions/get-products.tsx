@@ -2,8 +2,6 @@ import { Product } from "@/types";
 import qs from "query-string";
 import { getApiUrl } from "@/lib/api";
 
-const URL = getApiUrl("products");
-
 interface Query {
   categoryId?: string;
   colorId?: string;
@@ -13,7 +11,7 @@ interface Query {
 
 const getProducts = async (query: Query): Promise<Product[]> => {
   const url = qs.stringifyUrl({
-    url: URL,
+    url: getApiUrl("products"),
     query: { 
       colorId: query.colorId,
       sizeId: query.sizeId,
