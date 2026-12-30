@@ -33,7 +33,7 @@ Key Features:
 
 ### Prerequisites
 
-**Node version 14.x**
+**Node.js version 20.9 or later**
 
 ### Cloning the repository
 
@@ -51,7 +51,9 @@ npm i
 
 
 ```js
-NEXT_PUBLIC_API_URL=
+NEXT_PUBLIC_API_URL=http://localhost:3000/api
+NEXT_PUBLIC_STORE_ID=
+NEXT_PUBLIC_MIDTRANS_CLIENT_KEY=
 ```
 
 

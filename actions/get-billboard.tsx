@@ -1,9 +1,12 @@
-import { Billboard } from "@/types";
+import { getApiUrl } from "@/lib/api";
+import type { Billboard } from "@/types";
 
-const URL = `${process.env.NEXT_PUBLIC_API_URL}/billboards`;
+const getBillboard = async (id: string): Promise<Billboard | null> => {
+  const res = await fetch(`${getApiUrl("billboards")}/${id}`);
 
-const getBillboard = async (id: string): Promise<Billboard> => {
-  const res = await fetch(`${URL}/${id}`);
+  if (!res.ok) {
+    return null;
+  }
 
   return res.json();
 };
