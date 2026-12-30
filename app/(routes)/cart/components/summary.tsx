@@ -6,6 +6,7 @@ import Button from "@/components/ui/button";
 import Currency from "@/components/ui/currency";
 import useCart from "@/hooks/use-cart";
 import FormCheckout, { type CheckoutFormData } from "@/components/formCheckout";
+import { getApiUrl } from "@/lib/api";
 
 const Summary = () => {
   const searchParams = useSearchParams();
@@ -49,16 +50,13 @@ const Summary = () => {
     //   }
     // );
 
-    const response = await fetch(
-      `${process.env.NEXT_PUBLIC_API_URL}/checkout`,
-      {
-        method: "POST",
-        body: JSON.stringify({
-          productIds: items.map((item) => item.id),
-          formData,
-        }),
-      }
-    );
+    const response = await fetch(getApiUrl("checkout"), {
+      method: "POST",
+      body: JSON.stringify({
+        productIds: items.map((item) => item.id),
+        formData,
+      }),
+    });
 
     const requestData = await response.json();
     window.snap.pay(requestData.token);

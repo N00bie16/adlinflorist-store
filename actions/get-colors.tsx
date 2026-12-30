@@ -1,6 +1,7 @@
 import { Color } from "@/types";
+import { getApiUrl } from "@/lib/api";
 
-const URL=`${process.env.NEXT_PUBLIC_API_URL}/colors`;
+const URL = getApiUrl("colors");
 
 const getColors = async (): Promise<Color[]> => {
   const res = await fetch(URL);

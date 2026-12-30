@@ -7,28 +7,28 @@ export const lists = [
         price: 10.99,
         rating: 5.0,
         ratingCount: 70,
-        image: '/image.png'
+        image: '/black-acetate-sunglasses.png'
       },
       {
         title: 'Wool Cashmere Jacket',
         price: 180,
         rating: 4.7,
         ratingCount: 23,
-        image: '/coat.png'
+        image: '/camel-blazer.png'
       },
       {
         title: 'Travel Pet Carrier',
         price: 42,
         rating: 4.5,
         ratingCount: 50,
-        image: '/bag.png'
+        image: '/black-travel-bag.png'
       },
       {
         title: 'Clem Cashmere Scarf',
         price: 65,
         rating: 4.9,
         ratingCount: 46,
-        image: '/scarf.png'
+        image: '/red-cashmere-scarf.png'
       }
     ]
   },
@@ -40,28 +40,28 @@ export const lists = [
         price: 180,
         rating: 4.7,
         ratingCount: 23,
-        image: '/coat.png'
+        image: '/camel-blazer.png'
       },
       {
         title: 'Acetate Sunglasses',
         price: 10.99,
         rating: 5.0,
         ratingCount: 70,
-        image: '/image.png'
+        image: '/black-acetate-sunglasses.png'
       },
       {
         title: 'Clem Cashmere Scarf',
         price: 65,
         rating: 4.9,
         ratingCount: 46,
-        image: '/scarf.png'
+        image: '/red-cashmere-scarf.png'
       },
       {
         title: 'Travel Pet Carrier',
         price: 42,
         rating: 4.5,
         ratingCount: 50,
-        image: '/bag.png'
+        image: '/black-travel-bag.png'
       },
     ]
   }
